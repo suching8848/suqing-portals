@@ -1,5 +1,7 @@
 # 蘇清的传送门 / SuQing's Portals
 
+[简体中文](README.md) · [English](README.en.md)
+
 适配 LiveWire 2.2.0。单独由 LiveWire 供电时，给已接线的第三方设备保留一个常规结算周期的电量。
 
 当前版本为 **0.1.6-rc.14**，面向 **B42.22.2 单人游戏**。Mod ID 为 `SuQingPortals`。本体使用纯 Lua，Viewpoint 外观适配可选。
@@ -53,5 +55,3 @@
 - `publishing/Release_0.1.5` 保存 42.21 工坊版验收与发布资料，`publishing/Release_0.1.4` 保存上一版记录。
 
 所有游戏内操作仍由用户完成。隔离入口和供电模板可继续用于后续复查，路径及名单以相应实际部署／模板回执为准，不能由旧文档推定正式名单。正式部署前须完成本轮完整存档及相关配置备份，恢复以该备份回执为准。
-
-English: [README.en.md](README.en.md).

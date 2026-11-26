@@ -1,5 +1,7 @@
 # SuQing's Portals / 蘇清的传送门
 
+[简体中文](README.md) · [English](README.en.md)
+
 Supports LiveWire 2.2.0. Standalone LiveWire charging reserves one normal simulation step of demand from wired third-party appliances.
 
 Version **0.1.6-rc.14** targets **B42.22.2 single-player**. The mod ID is `SuQingPortals`. It uses pure Lua, with optional Viewpoint visuals.
@@ -53,5 +55,3 @@ Travel validates the destination identity and exit before completion. Failure re
 - `publishing/Release_0.1.5` contains the B42.21 Workshop build’s acceptance and publication materials. The previous records are in `publishing/Release_0.1.4`.
 
 The user performs all gameplay operation. Existing isolated entries and outage templates remain available for repeat checks; actual paths/lists belong to their deployment/template receipts. Historical notes do not establish personal enablement. Complete this round's full save and relevant configuration backup before personal deployment; recovery follows that verified backup receipt.
-
-中文：[README.md](README.md).
