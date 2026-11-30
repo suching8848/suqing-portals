@@ -159,3 +159,9 @@ function TEST.player(square, index)
     TEST.players[player.index] = player
     return player
 end
+
+local nextMockUUID = 0
+function getRandomUUID()
+    nextMockUUID = nextMockUUID + 1
+    return '263cd9f0-a61d-4a72-aaaa-' .. tostring(nextMockUUID)
+end

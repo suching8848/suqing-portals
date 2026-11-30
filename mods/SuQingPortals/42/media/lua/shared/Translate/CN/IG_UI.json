@@ -49,6 +49,7 @@
   "IGUI_SQP_Result_player_unavailable": "此人物暂时无法传送。",
   "IGUI_SQP_Result_too_far": "请走到传送门三格内，且位于同一楼层。",
   "IGUI_SQP_Result_portal_busy": "传送门正在处理另一项操作。",
+  "IGUI_SQP_Result_transfer_record_conflict": "两条传送记录共用了编号，传送门正在等待恢复。",
   "IGUI_SQP_Result_invalid_battery": "请选择完好的原版汽车电池。",
   "IGUI_SQP_Result_battery_not_owned": "此电池已不在人物的随身物品中。",
   "IGUI_SQP_Result_invalid_slot": "此电池槽不可用。",

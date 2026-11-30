@@ -49,6 +49,7 @@
   "IGUI_SQP_Result_player_unavailable": "This character cannot teleport right now.",
   "IGUI_SQP_Result_too_far": "Move within three tiles of the portal on the same floor.",
   "IGUI_SQP_Result_portal_busy": "The portal is processing another operation.",
+  "IGUI_SQP_Result_transfer_record_conflict": "Two saved trips share an ID. The portal is waiting for recovery.",
   "IGUI_SQP_Result_invalid_battery": "Choose an intact car battery.",
   "IGUI_SQP_Result_battery_not_owned": "That battery is no longer in the character's inventory.",
   "IGUI_SQP_Result_invalid_slot": "That battery slot is unavailable.",

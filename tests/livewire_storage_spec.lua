@@ -159,7 +159,7 @@ portal.data.SuQingPortals.pendingToken = nil
 advance(0.1)
 near(charge(), 0.1, "unlocking starts a fresh observation")
 
-version = "1.7.3"
+version = "2.2.2"
 check(not E.info(portal).metered, "unknown Live Wire version refuses settlement")
 version = modern and "1.7.2" or "2.0.1"
 check(not E.info(portal).metered, "mismatched LiveWire runtime and package refuse settlement")
@@ -187,7 +187,7 @@ square.room, square.grid = nil, false
 grid.demand = 10000
 check(not E.info(portal).metered, "existing loads retain a storage reserve")
 grid.demand = 0
-if lw.VERSION == "2.2.0" then
+if lw.VERSION == "2.2.0" or lw.VERSION == "2.2.1" or lw.VERSION == "2.3.0" or lw.VERSION == "2.3.2" then
     grid.linkedW = 10000
     check(not E.info(portal).metered, "wired third-party loads retain a storage reserve")
     grid.linkedW = -1

@@ -20,7 +20,6 @@ local function store()
     local data = ModData.getOrCreate(World.STORE_KEY)
     if not data.schema or data.schema < Core.SCHEMA then data.schema = Core.SCHEMA end
     data.nextId = data.nextId or 1
-    data.nextTransfer = data.nextTransfer or 1
     data.nextPlayer = data.nextPlayer or 1
     data.portals = data.portals or {}
     data.pending = data.pending or {}
@@ -139,6 +138,94 @@ local function visual(object)
     if SP.Visual and SP.Visual.apply then SP.Visual.apply(object, mask) end
 end
 
+local function isTransferFor(ticket, token, sourceId)
+    return type(ticket) == "table" and ticket.token == token and ticket.sourceId == sourceId
+        and type(ticket.targetId) == "string" and type(ticket.playerKey) == "string"
+        and type(ticket.receipt) == "table" and #ticket.receipt > 0
+end
+
+local function sameTransfer(first, second)
+    if type(second) ~= "table" or not isTransferFor(first, second.token, second.sourceId)
+        or first.targetId ~= second.targetId or first.playerKey ~= second.playerKey
+        or first.created ~= second.created then return false end
+    local origin, otherOrigin = first.origin, second.origin
+    if origin ~= otherOrigin and (type(origin) ~= "table" or type(otherOrigin) ~= "table" or origin.x ~= otherOrigin.x
+        or origin.y ~= otherOrigin.y or origin.z ~= otherOrigin.z) then return false end
+    if #first.receipt ~= #second.receipt then return false end
+    for index, expected in ipairs(second.receipt) do
+        local entry = first.receipt[index]
+        if type(entry) ~= "table" or type(expected) ~= "table" or entry.slot ~= expected.slot
+            or entry.itemId ~= expected.itemId or entry.before ~= expected.before
+            or entry.after ~= expected.after then return false end
+    end
+    return true
+end
+
+local function terminal(ticket)
+    return ticket.phase == "committed" or ticket.phase == "refunded"
+end
+
+local function supersededByReturn(database, older, later)
+    if not isTransferFor(later, older.token, older.targetId) or later.targetId ~= older.sourceId
+        or older.playerKey ~= later.playerKey or older.phase ~= "debited" or later.phase ~= "committed"
+        or type(older.created) ~= "number" or type(later.created) ~= "number"
+        or not (later.created > older.created) then return false end
+    for _, ticket in pairs(database.pending) do
+        if ticket.playerKey == older.playerKey then return false end
+    end
+    return true
+end
+
+local function clearTransfer(data)
+    data.pendingToken, data.pendingTransfer, data.recoveryError = nil, nil, nil
+end
+
+local function reconcileTransfer(database, object, data)
+    local token = data.pendingToken
+    if not token then return end
+    local saved, completed, pending = data.pendingTransfer, database.completed[token], database.pending[token]
+    if not isTransferFor(saved, token, data.id) then
+        data.recoveryError = "transfer_record_conflict"
+        return
+    end
+    if completed and not sameTransfer(completed, saved) then
+        if supersededByReturn(database, saved, completed) then
+            -- Two saves reused the token. A later completed return proves there
+            -- is no older trip to resume. Preserve the original battery state.
+            clearTransfer(data)
+            print("[SuQingPortals] released superseded transfer " .. token .. " at " .. data.id)
+        else
+            data.recoveryError = "transfer_record_conflict"
+        end
+        return
+    end
+    if pending and not sameTransfer(pending, saved) then
+        data.recoveryError = "transfer_record_conflict"
+        return
+    end
+    if not completed and not pending then
+        if terminal(saved) then
+            completed = saved
+            database.completed[token] = saved
+        else
+            -- The source chunk can outlive its global reservation.
+            database.pending[token] = saved
+        end
+    end
+    if completed and terminal(completed) then
+        local items = World.batteries(object)
+        local before = chargeSnapshot(items)
+        local settled, code = Core.settle(items, completed.receipt, completed.phase == "committed")
+        if settled then settled, code = persistMutation(object, items, before) end
+        if settled then
+            clearTransfer(data)
+            completed.sourceSettled = true
+        else
+            data.recoveryError = code
+        end
+    end
+end
+
 function World.register(object, options)
     if not supported() then return nil, "singleplayer_only" end
     if not object or not object:getSquare() then return nil, "missing_portal" end
@@ -171,22 +258,7 @@ function World.register(object, options)
     record.removed = false
     database.portals[data.id] = record
     runtime.objects[data.id] = object
-    if data.pendingToken then
-        local completed = database.completed[data.pendingToken]
-        if type(completed) == "table" then
-            local items = World.batteries(object)
-            local before = chargeSnapshot(items)
-            local settled, code = Core.settle(items, completed.receipt, completed.phase == "committed")
-            if settled then settled, code = persistMutation(object, items, before) end
-            if settled then
-                data.pendingToken, data.pendingTransfer = nil, nil
-                completed.sourceSettled = true
-            else data.recoveryError = code end
-        elseif not database.pending[data.pendingToken] and data.pendingTransfer then
-            -- The object chunk may have been saved after the global journal.
-            database.pending[data.pendingToken] = data.pendingTransfer
-        end
-    end
+    reconcileTransfer(database, object, data)
     Slots.ensure(object)
     visual(object)
     dirty(object)
@@ -258,7 +330,8 @@ function World.getSnapshot(object)
     snapshot.storageReady = valid
     snapshot.migrationRequired = data.schema ~= 3 or data.migrationJournal ~= nil
     snapshot.migrationError = data.migrationError
-    snapshot.reason = validationCode or (data.pendingToken and "portal_busy") or
+    snapshot.reason = validationCode or (data.pendingToken and (data.recoveryError == "transfer_record_conflict"
+        and data.recoveryError or "portal_busy")) or
         (data.chargeError == "power_rollback_failed" and "power_rollback_failed") or nil
     snapshot.legacyItems = {}
     if data.schema == 1 then
@@ -491,13 +564,21 @@ end
 function World.getPending(player)
     if not player then return nil end
     local marker = player:getModData().SuQingPortalsPending
-    if marker and store().pending[marker.token] and store().pending[marker.token].playerKey == playerKey(player) then
-        return store().pending[marker.token]
+    local pending = store().pending
+    local marked = marker and pending[marker.token]
+    if marked then
+        if marked.sourceId == marker.sourceId and marked.targetId == marker.targetId
+            and marked.playerKey == playerKey(player) then return marked end
+        return nil, "transfer_record_conflict"
     end
-    for _, ticket in pairs(store().pending) do
-        if ticket.playerKey == playerKey(player) then return ticket end
+    local match
+    for _, ticket in pairs(pending) do
+        if ticket.playerKey == playerKey(player) then
+            if match then return nil, "transfer_record_conflict" end
+            match = ticket
+        end
     end
-    return nil
+    return match
 end
 
 function World.reserveTeleport(player, object)
@@ -505,7 +586,9 @@ function World.reserveTeleport(player, object)
     if not ok then return nil, code end
     local valid, invalidCode = World.validateContainer(object)
     if not valid then return nil, invalidCode end
-    if World.getPending(player) then return nil, "transfer_pending" end
+    local existing, pendingError = World.getPending(player)
+    if pendingError then return nil, pendingError end
+    if existing then return nil, "transfer_pending" end
     local database, data = store(), objectData(object)
     local source = database.portals[data.id]
     local target = source.pairId and database.portals[source.pairId]
@@ -516,8 +599,7 @@ function World.reserveTeleport(player, object)
     if not receipt then return nil, failure end
     local token
     repeat
-        token = "SQPT-" .. tostring(database.nextTransfer)
-        database.nextTransfer = database.nextTransfer + 1
+        token = "SQPT-" .. getRandomUUID()
     until not database.pending[token] and not database.completed[token]
     local ticket = { token = token, sourceId = source.id, targetId = target.id, playerKey = playerKey(player),
         playerNum = player:getPlayerNum(),
@@ -560,12 +642,17 @@ local function finish(player, token, success, reason)
     local object = World.findObject(ticket.sourceId)
     if not object and not success then ticket.phase = "recovery_required"; return false, "source_not_loaded" end
     if object then
+        local data = objectData(object)
+        if data.pendingToken and (data.pendingToken ~= token or not sameTransfer(data.pendingTransfer, ticket)) then
+            ticket.phase, ticket.failure = "recovery_required", "transfer_record_conflict"
+            return false, ticket.failure
+        end
         local items = World.batteries(object)
         local before = chargeSnapshot(items)
         local settled, code = Core.settle(items, ticket.receipt, success)
         if settled then settled, code = persistMutation(object, items, before) end
         if not settled then ticket.phase, ticket.failure = "recovery_required", code; return false, code end
-        objectData(object).pendingToken, objectData(object).pendingTransfer = nil, nil
+        clearTransfer(data)
     end
     ticket.phase, ticket.reason = outcome, reason
     ticket.sourceSettled = object ~= nil
@@ -588,9 +675,11 @@ local function finish(player, token, success, reason)
     if count > 32 then
         local oldest
         for completed, completion in pairs(database.completed) do
-            local number = tonumber(string.match(completed, "(%d+)$")) or 0
             if type(completion) ~= "table" or completion.sourceSettled then
-                if not oldest or number < oldest.number then oldest = { token = completed, number = number } end
+                local created = type(completion) == "table" and tonumber(completion.created) or 0
+                if not oldest or created < oldest.created or (created == oldest.created and completed < oldest.token) then
+                    oldest = { token = completed, created = created }
+                end
             end
         end
         if oldest then database.completed[oldest.token] = nil end
@@ -611,7 +700,8 @@ function World.abortTeleport(ticket, player)
 end
 
 function World.recoverPlayer(player, verifiedOutcome)
-    local ticket = World.getPending(player)
+    local ticket, pendingError = World.getPending(player)
+    if pendingError then return false, pendingError end
     if not ticket then
         -- A player-file marker can outlive the world journal after a completed
         -- save. Never manufacture a refund from the marker alone.

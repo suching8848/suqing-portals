@@ -401,7 +401,9 @@ end
 function T.recover(player)
     if not player or isClient() or isServer() or T.active[key(player)] then return end
     local marker = travelData(player)
-    local ticket = P.World and P.World.getPending and P.World.getPending(player)
+    local ticket, pendingError
+    if P.World and P.World.getPending then ticket, pendingError = P.World.getPending(player) end
+    if pendingError then return message(player, pendingError) end
     if not ticket then
         if marker then
             if T.safeSquare(player:getSquare(), player) then
