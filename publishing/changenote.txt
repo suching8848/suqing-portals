@@ -1,0 +1,6 @@
+0.1.6-rc.19 · 2026-11-30
+支持 LiveWire 2.3.2 的供电与停电结算，修复中断旅程留下的传送锁。
+已完成离线核验，游戏内验收按各功能记录。
+
+Adds LiveWire 2.3.2 power checks and outage settlement, and recovers locks left by interrupted trips.
+Checked offline. See the module guides for gameplay verification.

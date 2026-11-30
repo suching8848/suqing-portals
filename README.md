@@ -4,6 +4,8 @@
 
 ## 0.1.6-rc.19 · 2026-11-30
 
+已发布 0.1.6-rc.19。从 Steam 下载的 167 个文件均与发布包一致。[创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3834693880) · [核验记录](publishing/verification-20261130.json)
+
 支持 LiveWire 2.3.2 的供电与停电结算，修复中断旅程留下的传送锁。 已完成 B42.22.2 单人离线检查，本轮交互待进档验收。
 
 适配 LiveWire 2.2.0。单独由 LiveWire 供电时，给已接线的第三方设备保留一个常规结算周期的电量。

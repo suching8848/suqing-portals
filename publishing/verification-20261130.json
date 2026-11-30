@@ -1,0 +1,32 @@
+{
+  "app_id": 108600,
+  "publishedfileid": "3834693880",
+  "slug": "portals",
+  "version": "0.1.6-rc.19",
+  "workshop_visibility": "public",
+  "source_commit": "95fe568ebf1d85f897dad50cdc190ec7aa1186b5",
+  "previous_version": "0.1.6-rc.14",
+  "previous_tree_sha256": "226158316743f5b031d28567e1c72941a3ace0d3d8fb1a25be69903f47fb586a",
+  "previous_workshop_manifest": "7846679495238213052",
+  "workshop_manifest": "4827976648065231538",
+  "mod_versions": {
+    "SuQingPortals": "0.1.6-rc.19",
+    "SuQingPortalsTravelGuard": "0.1.0-rc.1",
+    "SuQingViewpointModelResources": "1.0.0"
+  },
+  "content_tree_sha256": "9086171d36de0196de8f1621aa6d734a59d4a5caabd6a7281dc120ae35bafabd",
+  "files": 167,
+  "content_bytes": 17587452,
+  "description_sha256": "e1dabd540042643f2aecb1dbaea02b23a9c64214fb5a9e2f93c38669944dbfbd",
+  "note_sha256": "bc8c3fb3053b14455fe55ad61c2643cbc4d3da650f7e702cd9ae68e185bff0a2",
+  "steam_submit_result": 1,
+  "verified_at_bjt": "2026-11-30T11:06:05+08:00",
+  "steam_updated_at_bjt": "2026-11-30T11:03:10+08:00",
+  "verification": {
+    "native_uncached": true,
+    "public_api": true,
+    "steamcmd_anonymous_download": true,
+    "every_downloaded_file_sha256_matches_frozen_content": true,
+    "existing_title_preview_gallery_tags_visibility_dependencies_preserved": true
+  }
+}

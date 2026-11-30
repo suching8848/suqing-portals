@@ -4,6 +4,8 @@
 
 ## 0.1.6-rc.19 · 2026-11-30
 
+Public release 0.1.6-rc.19. All 167 downloaded files matched the release package. [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3834693880) · [Verification](publishing/verification-20261130.json)
+
 Adds LiveWire 2.3.2 power checks and outage settlement, and recovers locks left by interrupted trips. Offline checks cover Build 42.22.2 single-player. The new interactions await in-game confirmation.
 
 Supports LiveWire 2.2.0. Standalone LiveWire charging reserves one normal simulation step of demand from wired third-party appliances.
