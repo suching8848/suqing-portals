@@ -1,0 +1,18 @@
+{
+  "app_id": 108600,
+  "workshop_id": "3834693880",
+  "version": "0.1.6-rc.21+b42.23.0",
+  "workshop_manifest": "1602807782971566337",
+  "content_tree_sha256": "b1c7b21b0d72245f06dca1831ec1342cae9b40c69a2760c6c9563705ee85a841",
+  "mod_versions": {
+    "SuQingPortals": "0.1.6-rc.21",
+    "SuQingPortalsTravelGuard": "0.1.0-rc.1",
+    "SuQingViewpointModelResources": "1.0.0"
+  },
+  "content_bytes": 31122522,
+  "content_file_count": 307,
+  "verified_at_bjt": "2026-12-15 00:30:35",
+  "published_at_bjt": "2026-12-15 00:29:29",
+  "anonymous_download_matches": true,
+  "in_game_tested": false
+}

@@ -2,6 +2,16 @@
 
 [简体中文](README.md) · [English](README.en.md)
 
+## B42.23.0 · 2026-12-15
+
+[3834693880 · 0.1.6-rc.21+b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3834693880) · [SHA-256](publishing/42.23.0-3834693880.json)
+
+Adds a 42.23.0 branch with the existing Mod IDs and keeps previous builds. Travel protection requires ZombieBuddy 2.3.4, PZO 25212dd7 and fresh JAR approval. Viewpoint resources are deferred.Version selection, Lua and configuration were checked offline. In-game checks are pending.
+
+The [branch manifest](publishing/branches-42.23.0.json) lists Workshop file hashes. Install the complete release from the original Workshop page linked above. Some assets and compiled files are distributed in the Workshop package only.
+
+---
+
 ## 0.1.6-rc.19 · 2026-11-30
 
 Public release 0.1.6-rc.19. All 167 downloaded files matched the release package. [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3834693880) · [Verification](publishing/verification-20261130.json)

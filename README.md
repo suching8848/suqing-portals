@@ -2,6 +2,16 @@
 
 [简体中文](README.md) · [English](README.en.md)
 
+## B42.23.0 · 2026-12-15
+
+[3834693880 · 0.1.6-rc.21+b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3834693880) · [SHA-256](publishing/42.23.0-3834693880.json)
+
+新增 42.23.0 分支，保留旧版分支与 Mod ID。保留传送保护，需匹配 ZombieBuddy 2.3.4、PZO 25212dd7 并批准新 JAR。Viewpoint 资源暂缓。已离线检查版本选择、Lua 编译和配置，实机待验收。
+
+[分支文件清单](publishing/branches-42.23.0.json)列出工坊文件及校验值。完整安装包请使用上面的原工坊条目。部分资源和编译产物仅随工坊包分发。
+
+---
+
 ## 0.1.6-rc.19 · 2026-11-30
 
 已发布 0.1.6-rc.19。从 Steam 下载的 167 个文件均与发布包一致。[创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3834693880) · [核验记录](publishing/verification-20261130.json)

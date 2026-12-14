@@ -17,20 +17,20 @@
   "identity_policy": "Reuse this item for later updates; never create another item merely because a new local candidate is prepared.",
   "uploaded": true,
   "uploaded_verified_private": false,
-  "verified_at_bjt": "2026-11-30T11:03:32+08:00",
+  "verified_at_bjt": "2026-12-15 00:30:35",
   "verification_scope": "Uncached SteamUGC readback, public API and SHA-256 for every independently downloaded SteamCMD file.",
   "preparation_record_policy": "This file records the current Workshop item. Immutable preparation records retain their freeze-time status.",
-  "version": "0.1.6-rc.19",
+  "version": "0.1.6-rc.21+b42.23.0",
   "gameplay_accepted_version": "0.1.5",
-  "content_tree_sha256": "9086171d36de0196de8f1621aa6d734a59d4a5caabd6a7281dc120ae35bafabd",
+  "content_tree_sha256": "b1c7b21b0d72245f06dca1831ec1342cae9b40c69a2760c6c9563705ee85a841",
   "title": "蘇清的传送门 | SuQing's Portals [SP]",
   "mod_versions": {
-    "SuQingPortals": "0.1.6-rc.19",
+    "SuQingPortals": "0.1.6-rc.21",
     "SuQingPortalsTravelGuard": "0.1.0-rc.1",
     "SuQingViewpointModelResources": "1.0.0"
   },
-  "content_bytes": 17587452,
-  "content_file_count": 167,
+  "content_bytes": 31122522,
+  "content_file_count": 307,
   "tags": [
     "Build 42",
     "Items",
@@ -49,10 +49,17 @@
     "record_file": "publishing/workshop-item.json"
   },
   "native_verification": "publishing/verification-20261130.json",
-  "published_at_bjt": "2026-11-30T11:03:10+08:00",
+  "published_at_bjt": "2026-12-15 00:29:29",
   "public_api_readback_verified": true,
   "uploaded_verified_public": true,
-  "workshop_manifest": "4827976648065231538",
-  "source_git_commit": "95fe568ebf1d85f897dad50cdc190ec7aa1186b5",
-  "workshop_updated_at_bjt": "2026-11-30T11:03:10+08:00"
+  "workshop_manifest": "1602807782971566337",
+  "workshop_updated_at_bjt": "2026-12-15 00:29:29",
+  "current_update_version": "0.1.6-rc.21+b42.23.0",
+  "current_publication": "publishing/42.23.0-3834693880.json",
+  "current_content_tree_sha256": "b1c7b21b0d72245f06dca1831ec1342cae9b40c69a2760c6c9563705ee85a841",
+  "current_mod_versions": {
+    "SuQingPortals": "0.1.6-rc.21",
+    "SuQingPortalsTravelGuard": "0.1.0-rc.1",
+    "SuQingViewpointModelResources": "1.0.0"
+  }
 }

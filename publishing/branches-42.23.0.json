@@ -1,0 +1,572 @@
+{
+  "SuQingPortals": {
+    "folder": "mods/SuQingPortals/42.23",
+    "files": {
+      "icon.png": {
+        "sha256": "dfef6bb80ef8ffbd6f571674d24307f0b8a2e724fc0060dc15797fc3496e85c1",
+        "bytes": 88505
+      },
+      "mod.info": {
+        "sha256": "71890bd13e03e989c70b4025db41d852b4976ee9474a4917cffca05c1c471257",
+        "bytes": 2135
+      },
+      "poster.png": {
+        "sha256": "a43341105e1f32c816f38be720f373afb031cd1eb2a28fdea91eae89ea4e2d80",
+        "bytes": 2288402
+      },
+      "media/sandbox-options.txt": {
+        "sha256": "14f0fd748570986b8479642fb22d4787d6de9b8005045a97a62b790156f982c3",
+        "bytes": 391
+      },
+      "media/suqing_portal_01.tiles": {
+        "sha256": "c678f1bc6351e74a32397a0577fd1465f071e631d246e6cb1a49ca39a78d33e4",
+        "bytes": 7490
+      },
+      "media/scripts/SuQingPortals_Building.txt": {
+        "sha256": "8a3b9c397bb7e22e9613800374d3c5f2aaf5b8a3950d5150977f6d4f0d6dbf17",
+        "bytes": 2236
+      },
+      "media/scripts/SuQingPortals_Xui.txt": {
+        "sha256": "0a8f5febfd313992a4225207e6846d181a535cdfd8d6b53e3683fca54fb872e2",
+        "bytes": 294
+      },
+      "media/texturepacks/SuQingPortals_tiles.pack": {
+        "sha256": "38b0fe6cd576aa2f551a15987a1be9a60b5b419b9fc0e9ac6cb1e995ff87ae8c",
+        "bytes": 1299107
+      },
+      "media/textures/Item_SuQingPortal.png": {
+        "sha256": "ad614989909e86ecd924007e18463d693bc0d6ee3ba0f71d107cf55acdf444b4",
+        "bytes": 9235
+      },
+      "media/viewpoint/package.properties": {
+        "sha256": "2be5c731048643153057f66be136dd51504d476e64abe79ece96c2c860c87d69",
+        "bytes": 4141
+      },
+      "media/viewpoint/portal.mtl": {
+        "sha256": "60e24361b624a8f31c5d3d368e9eca57ecf219e28fbb2c683e6155e24a44a063",
+        "bytes": 103
+      },
+      "media/viewpoint/portal_0.obj": {
+        "sha256": "bbdb1531a602706e1684b7f612b0857ae004c8763b863baf0b4418bdd9153c4c",
+        "bytes": 217017
+      },
+      "media/viewpoint/portal_1.obj": {
+        "sha256": "a0260fcbb3a4ac5b1d7c6e5b590caa613e0c7d37da73fe30892413d4a7948a91",
+        "bytes": 224169
+      },
+      "media/viewpoint/portal_10.obj": {
+        "sha256": "599aede03c49dcb0e5536e8298466ae5f9413b1523fb0404d81d542e59fcd867",
+        "bytes": 231250
+      },
+      "media/viewpoint/portal_11.obj": {
+        "sha256": "c45f490fa721d57742e956f9d1acadfc309e82221569851a7d10df800492aa2b",
+        "bytes": 238402
+      },
+      "media/viewpoint/portal_12.obj": {
+        "sha256": "6439539be93c75137a0661419c9e412379f3df09a5c964c615ec99323867451f",
+        "bytes": 231178
+      },
+      "media/viewpoint/portal_13.obj": {
+        "sha256": "1c77067da8b646b0ee990af410aafbcf889711ec92fce63e4f14eba04d4fbdf7",
+        "bytes": 238330
+      },
+      "media/viewpoint/portal_14.obj": {
+        "sha256": "cf66625e1efcf31e69625c483509326bae9a62136d74e5b319152a252e2371fe",
+        "bytes": 238330
+      },
+      "media/viewpoint/portal_15.obj": {
+        "sha256": "22c75d3ffdc7d627c96ecc55d1cb3bcacaa6f09b8a7f44c65968c498de227634",
+        "bytes": 245482
+      },
+      "media/viewpoint/portal_2.obj": {
+        "sha256": "5be53dcedf02b393e4f249301271a9a7e3980f35a40a4d4886b5903d6bb16889",
+        "bytes": 224169
+      },
+      "media/viewpoint/portal_3.obj": {
+        "sha256": "671990054ce5ad0288a90278e66f0082d5a9d5d6001a7ce49bdb6af7815ff2de",
+        "bytes": 231321
+      },
+      "media/viewpoint/portal_4.obj": {
+        "sha256": "91a251ab4dbb4f43e6462638f67c704fedeb147890520256e6f1b120aca07231",
+        "bytes": 224097
+      },
+      "media/viewpoint/portal_5.obj": {
+        "sha256": "0c9ce3c947c929f2c3f273b398b32474461fd0860beb7e61743c3cf29224afa2",
+        "bytes": 231249
+      },
+      "media/viewpoint/portal_6.obj": {
+        "sha256": "896cf4c2f2d355efd58fc2e6aec9076b7fff0e2d98ffbb63352d5d3ff5faa7f1",
+        "bytes": 231249
+      },
+      "media/viewpoint/portal_7.obj": {
+        "sha256": "a854c83cc3cc0fd5a28e90e5c839a611bcb0a9dc384e93212cc8000ce4956bdb",
+        "bytes": 238401
+      },
+      "media/viewpoint/portal_8.obj": {
+        "sha256": "0b067bc3ba50aaf8fe7298be7e41e3ce1a22974e7c1fd9a526c829603b7c7533",
+        "bytes": 224097
+      },
+      "media/viewpoint/portal_9.obj": {
+        "sha256": "f82fc2ebf9a5950cf2197cbe95449cbdf3b4add89fa30d834e36ff59e8566e03",
+        "bytes": 231249
+      },
+      "media/viewpoint/portal_atlas.png": {
+        "sha256": "1c2a34206869c466c579e2bcc65a13d4a31ee296b7e924d62a558fb008d742c0",
+        "bytes": 130491
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_0.png": {
+        "sha256": "e69d1f6eda23c6c6b32adef82d0bf32164c941fbd07162b9f3005bba92b58f53",
+        "bytes": 23164
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_1.png": {
+        "sha256": "9532f0e891f469030a1dd7ab5f0f9a41ce9e8168f23087853077efe55ea7c532",
+        "bytes": 22598
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_10.png": {
+        "sha256": "a55911c468aca6ffa38c4ae77ce31a2d184b5a935df6584c7ce3ae55fbc2c586",
+        "bytes": 19942
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_11.png": {
+        "sha256": "4ad5a988afcb54f37aff8588dd4a4c5844a1752c93ed57885fca871d5be19bbc",
+        "bytes": 20502
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_12.png": {
+        "sha256": "a2afa584df99e28499eea6b5afb1027e55ed19cfbb3d4f6a8656871aa4ce064b",
+        "bytes": 23918
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_13.png": {
+        "sha256": "632151014f4fd3a6da232c5296e5139260b6d26a322c806c161d058134ba43ad",
+        "bytes": 23153
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_14.png": {
+        "sha256": "66b43f67ee6345b47e828ac4f300f2e1b1f3dabac04eb907dd6f804da90b1772",
+        "bytes": 20147
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_15.png": {
+        "sha256": "4dc26452e1d89492657f0bfd2e0e606ec5f2474d3b86f4ae7e687d84361e3a48",
+        "bytes": 20628
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_16.png": {
+        "sha256": "30dde0f3ad34f0f2ae93ecf5d49ba78a57dab48cc733a090ffedd70c83da4105",
+        "bytes": 23523
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_17.png": {
+        "sha256": "b33df2b8e2acccf25f604dd18003318054b8bd8a2dc34d3da4484fc96e5df826",
+        "bytes": 22996
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_18.png": {
+        "sha256": "68b2199a438a2891e8a8ea873afb84750c790fb5f793e7876e1f8f26a5a8d136",
+        "bytes": 20081
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_19.png": {
+        "sha256": "2e10d006e9fac7999d02734c61cc3c4812d04f0d03de85e3044575b54a1b9816",
+        "bytes": 20316
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_2.png": {
+        "sha256": "7bee72ca0822ab58385135e76fad811ba6d7638eab04942ac6d42bde1dde9440",
+        "bytes": 19944
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_20.png": {
+        "sha256": "c949cdb5bc13d505c1b67bfcb9c7f618a765fa39e85fdf0d0eedbaf9fef37bf3",
+        "bytes": 24002
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_21.png": {
+        "sha256": "516947bb7256b5f0d9774eec036b5e155c9188c90acd011957e60a123857ebc7",
+        "bytes": 23235
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_22.png": {
+        "sha256": "c2ea769e749c4e1e901b5a6d9ccef22ecd9a0ec88fa440570cc480c6a527f95d",
+        "bytes": 20300
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_23.png": {
+        "sha256": "bd6c9e8af78e8a42b9f304c32954fc2380051a7b1cb919fbca837e8ce61a444e",
+        "bytes": 20582
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_24.png": {
+        "sha256": "4ec26493ad0bc32b1a0ab9379e9002b27183c982d59a08b6efb669f18f2e50be",
+        "bytes": 23815
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_25.png": {
+        "sha256": "2e1581e8c2c50497d5cf944b1cf754f1eae0744ecacb2db4ddae805d2b46c7a7",
+        "bytes": 23242
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_26.png": {
+        "sha256": "d8a257125cc45602b31a11bf8532535f47ad9b89fc74190203f0ea18fde84978",
+        "bytes": 20092
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_27.png": {
+        "sha256": "10300be7301383c9f7eebf93b0bd64cbdecf80d93e06b82057b5f183ff992d89",
+        "bytes": 20487
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_28.png": {
+        "sha256": "bf7e12698ea1e386c2e7d810748909d77b263555b9ed5b5457c7bf3622cefa39",
+        "bytes": 24220
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_29.png": {
+        "sha256": "9ff1e22746c441c3380bf651e91fb05b2135a62eebdb8fe6d9f80fc90be6d760",
+        "bytes": 23447
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_3.png": {
+        "sha256": "6ea1a1b782e821f54f81cae359a5150c22d6196e1c5c38ab06e7a73d6f627c63",
+        "bytes": 20324
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_30.png": {
+        "sha256": "c7e6b8f77529629bbf1f8520335cd69db1186355dcd87ced5b5060317de2032a",
+        "bytes": 20316
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_31.png": {
+        "sha256": "d85f534832b6a262203ebaa31dc777db1ee9d68b07b6ba80510a7348ca02770f",
+        "bytes": 20619
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_32.png": {
+        "sha256": "ca09492001889d7848107afd7ad1e29b08ed69157a336fe8fdc5358662c46e3d",
+        "bytes": 23390
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_33.png": {
+        "sha256": "242b72e17a03ec28a561febd6efa98cd73d2ded7042b2ee37c3cbc213f669c8c",
+        "bytes": 23263
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_34.png": {
+        "sha256": "8e0cf379b1f770cbeb2a4f3ecc281fcc7b3ec10245e33f8feae729b64cc85c53",
+        "bytes": 20447
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_35.png": {
+        "sha256": "b6a32f5b046e14f8560bd4f4304a8d361102add81b7586f33ed3e9c2434b5275",
+        "bytes": 20483
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_36.png": {
+        "sha256": "afc8adc83be6456fe2bf4969c37beda6f228c987efb163b92011b9f066f42c58",
+        "bytes": 23876
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_37.png": {
+        "sha256": "137f8679bc644a794de81217aa235eea2cd0e3346ec1ad1bed518c259ccaa628",
+        "bytes": 23536
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_38.png": {
+        "sha256": "c70aca3c3e596f1e8022cfdd693332ad26701502859f26ff2407a832e9628b5f",
+        "bytes": 20653
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_39.png": {
+        "sha256": "9b19c3374e0efa67719c33a969afa8210efcab404a1f980c425039c785183a8c",
+        "bytes": 20741
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_4.png": {
+        "sha256": "d5e4dcd4bcb97e7e59cf15221de2b33f834bb8aebf358288ddc17885bdb300b1",
+        "bytes": 23674
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_40.png": {
+        "sha256": "774f91903e2acd80624598607e3a15f5d03419b4794989b050e77617d78ee27d",
+        "bytes": 23701
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_41.png": {
+        "sha256": "a11cfc86471511673f211d8e11349c37e0412dee57814cededd936971adfb781",
+        "bytes": 23536
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_42.png": {
+        "sha256": "ca3f8fae02648a49e8ecbb74324361e437754b8550ac363ef3225ef7ad22b062",
+        "bytes": 20442
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_43.png": {
+        "sha256": "c4c0d1d5801591c2760dcba92cbda61ddd9b41c27a8bc6928ae0fcd4650a8a2e",
+        "bytes": 20640
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_44.png": {
+        "sha256": "693da34482f7da00eff8b7e81b06fdba9ecfd45e5497dd8154db4343f51b3449",
+        "bytes": 24121
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_45.png": {
+        "sha256": "3be03296b9889dba3324f1bc0ab95d91d85f95e30f9abb924bed1c54ff0a84cb",
+        "bytes": 23799
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_46.png": {
+        "sha256": "2d916eb1692367ae58aec0b299776d95d8e50ddd1623dbf79fc29c3522f3ce5a",
+        "bytes": 20657
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_47.png": {
+        "sha256": "dfe2f92ad03e7eca55ce93527074b4726ab3963878d56f885173477db32095f0",
+        "bytes": 20773
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_48.png": {
+        "sha256": "badd5023e5011207ecff7ee4a1ad86e2c6d2127967ae6891cfa7dcc75312d908",
+        "bytes": 23660
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_49.png": {
+        "sha256": "2ce4a4ec633d08851c95ac57cab237fe363fc4ff6dc29bff3a976da1a8d73375",
+        "bytes": 23525
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_5.png": {
+        "sha256": "107e0e4e212facb84a4b121dd3c6665ec4a28caba51fa372d432d53ab1d2c6d9",
+        "bytes": 22889
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_50.png": {
+        "sha256": "d7537e418c0638132be10a21e693c79f8208404d832db3c4f77bd7137ff4e6aa",
+        "bytes": 20521
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_51.png": {
+        "sha256": "a95518baf6838f2bfd34ef045a49d9bc68ea5d6c759593864c32e566b0359b33",
+        "bytes": 20490
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_52.png": {
+        "sha256": "3af2e6334757d7a1d8a40cb6376a6c1d72f25587d7a350e43aa478b833d1ac18",
+        "bytes": 24139
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_53.png": {
+        "sha256": "5f9eaaeece131cd3d532cab450ebf0b3f6b0601bc05809e20d3623369dd0b0f3",
+        "bytes": 23769
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_54.png": {
+        "sha256": "6a178705f0faa4b5d78ffd72f457db73c5cfa70437a60e14190e0dc7d3e7a632",
+        "bytes": 20740
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_55.png": {
+        "sha256": "10b61896841fbdd07d6cc9be6ab2c974d5742ac647ec6427ecac4f05d6abf96a",
+        "bytes": 20743
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_56.png": {
+        "sha256": "347822efe65481f337a676b1893e8fc85567375355baedec02bfe17c91f47c3e",
+        "bytes": 23942
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_57.png": {
+        "sha256": "9787816efac74dc07348250b01e56a730ae5042abd9b502ca87294da9e15db2f",
+        "bytes": 23774
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_58.png": {
+        "sha256": "c1e57c4f5236a8d16e65064051943451e5ca46b39f11f9616604a9e5db0106ed",
+        "bytes": 20532
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_59.png": {
+        "sha256": "a3bacf0e51aebb379218f218f3811d804d2213c425ed51b16b3bdc9a557b6a0d",
+        "bytes": 20626
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_6.png": {
+        "sha256": "2ee637cb0493ec35b6cb8cd69277e7042e1d29bef4c1f80c0ec1accca8a04620",
+        "bytes": 20150
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_60.png": {
+        "sha256": "f5ae217e2333d58addacb2bf6933d7670c4eac6304ae7da085bb7072972dfa62",
+        "bytes": 24353
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_61.png": {
+        "sha256": "aecf81454a13eaf990e6b598f3cdfdb579fc53fd28695457d086ef0d6ab129dc",
+        "bytes": 23974
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_62.png": {
+        "sha256": "7ef76cc1b18fb46a4ac15be6597d65be9ac8f1eb1905a60d13fe48e4a05d4a0a",
+        "bytes": 20741
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_63.png": {
+        "sha256": "38292204a073b2d5e7d90ab2681925851ea66d64e19c1764776c57dae94079a3",
+        "bytes": 20766
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_7.png": {
+        "sha256": "a52ea3bec861d47c12a4279bce57d284566ebceeb389ff9afd158ef0ae9e1ae7",
+        "bytes": 20583
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_8.png": {
+        "sha256": "a7baebd9f33f26a415cc9687854aaaa123b0cf9bfa81959868273a99e9f6f370",
+        "bytes": 23498
+      },
+      "media/textures/SuQingPortals/suqing_portal_01_9.png": {
+        "sha256": "59b66631a242e992fcbdcc62fa16420638749e7f993199e8c2ebc52820d76dad",
+        "bytes": 22901
+      },
+      "media/models/SuQingPortals/portal.mtl": {
+        "sha256": "60e24361b624a8f31c5d3d368e9eca57ecf219e28fbb2c683e6155e24a44a063",
+        "bytes": 103
+      },
+      "media/models/SuQingPortals/portal_0.obj": {
+        "sha256": "bbdb1531a602706e1684b7f612b0857ae004c8763b863baf0b4418bdd9153c4c",
+        "bytes": 217017
+      },
+      "media/models/SuQingPortals/portal_1.obj": {
+        "sha256": "a0260fcbb3a4ac5b1d7c6e5b590caa613e0c7d37da73fe30892413d4a7948a91",
+        "bytes": 224169
+      },
+      "media/models/SuQingPortals/portal_10.obj": {
+        "sha256": "599aede03c49dcb0e5536e8298466ae5f9413b1523fb0404d81d542e59fcd867",
+        "bytes": 231250
+      },
+      "media/models/SuQingPortals/portal_11.obj": {
+        "sha256": "c45f490fa721d57742e956f9d1acadfc309e82221569851a7d10df800492aa2b",
+        "bytes": 238402
+      },
+      "media/models/SuQingPortals/portal_12.obj": {
+        "sha256": "6439539be93c75137a0661419c9e412379f3df09a5c964c615ec99323867451f",
+        "bytes": 231178
+      },
+      "media/models/SuQingPortals/portal_13.obj": {
+        "sha256": "1c77067da8b646b0ee990af410aafbcf889711ec92fce63e4f14eba04d4fbdf7",
+        "bytes": 238330
+      },
+      "media/models/SuQingPortals/portal_14.obj": {
+        "sha256": "cf66625e1efcf31e69625c483509326bae9a62136d74e5b319152a252e2371fe",
+        "bytes": 238330
+      },
+      "media/models/SuQingPortals/portal_15.obj": {
+        "sha256": "22c75d3ffdc7d627c96ecc55d1cb3bcacaa6f09b8a7f44c65968c498de227634",
+        "bytes": 245482
+      },
+      "media/models/SuQingPortals/portal_2.obj": {
+        "sha256": "5be53dcedf02b393e4f249301271a9a7e3980f35a40a4d4886b5903d6bb16889",
+        "bytes": 224169
+      },
+      "media/models/SuQingPortals/portal_3.obj": {
+        "sha256": "671990054ce5ad0288a90278e66f0082d5a9d5d6001a7ce49bdb6af7815ff2de",
+        "bytes": 231321
+      },
+      "media/models/SuQingPortals/portal_4.obj": {
+        "sha256": "91a251ab4dbb4f43e6462638f67c704fedeb147890520256e6f1b120aca07231",
+        "bytes": 224097
+      },
+      "media/models/SuQingPortals/portal_5.obj": {
+        "sha256": "0c9ce3c947c929f2c3f273b398b32474461fd0860beb7e61743c3cf29224afa2",
+        "bytes": 231249
+      },
+      "media/models/SuQingPortals/portal_6.obj": {
+        "sha256": "896cf4c2f2d355efd58fc2e6aec9076b7fff0e2d98ffbb63352d5d3ff5faa7f1",
+        "bytes": 231249
+      },
+      "media/models/SuQingPortals/portal_7.obj": {
+        "sha256": "a854c83cc3cc0fd5a28e90e5c839a611bcb0a9dc384e93212cc8000ce4956bdb",
+        "bytes": 238401
+      },
+      "media/models/SuQingPortals/portal_8.obj": {
+        "sha256": "0b067bc3ba50aaf8fe7298be7e41e3ce1a22974e7c1fd9a526c829603b7c7533",
+        "bytes": 224097
+      },
+      "media/models/SuQingPortals/portal_9.obj": {
+        "sha256": "f82fc2ebf9a5950cf2197cbe95449cbdf3b4add89fa30d834e36ff59e8566e03",
+        "bytes": 231249
+      },
+      "media/models/SuQingPortals/portal_atlas.png": {
+        "sha256": "1c2a34206869c466c579e2bcc65a13d4a31ee296b7e924d62a558fb008d742c0",
+        "bytes": 130491
+      },
+      "media/lua/shared/SuQingPortals/BatterySlots.lua": {
+        "sha256": "ec3e3865bd54e1d39e470db24a811bd3f8133b007f1e4aa2d3aa0632f3fdf329",
+        "bytes": 12005
+      },
+      "media/lua/shared/SuQingPortals/Core.lua": {
+        "sha256": "e9436b26d104c42aea1e899213558b54983403530d05925b4e4e0f7da196d134",
+        "bytes": 7576
+      },
+      "media/lua/shared/Translate/CN/IG_UI.json": {
+        "sha256": "d19bbe8f4e9e2bfe788989ab65f8020066dba705445e47a05e496d48e3c86a21",
+        "bytes": 12496
+      },
+      "media/lua/shared/Translate/CN/Mod.json": {
+        "sha256": "eddb798bfeba7d7f6931bca721d135699c17e895d34288203f060f29bd4fa427",
+        "bytes": 1251
+      },
+      "media/lua/shared/Translate/CN/Moveables.json": {
+        "sha256": "0eb4f6a7cbe36c8a3869cf049c42d13f9c4e31ef6535365ba75daffb7c6d0a06",
+        "bytes": 47
+      },
+      "media/lua/shared/Translate/CN/Recipes.json": {
+        "sha256": "10915df9ac2f1576584b6f42e594c94e9fe95e4bbbfb8cbe038f91d1076f3f75",
+        "bytes": 89
+      },
+      "media/lua/shared/Translate/CN/Sandbox.json": {
+        "sha256": "eb46dbf54d6e5129d1de539752966f49ead88af29a66ba310070912c9aa5ebeb",
+        "bytes": 874
+      },
+      "media/lua/shared/Translate/CN/Tooltip.json": {
+        "sha256": "d484c856e684728e767617f4fbc8062d7d57d620ba3afc2ca330168ba5ac0e5d",
+        "bytes": 339
+      },
+      "media/lua/shared/Translate/EN/IG_UI.json": {
+        "sha256": "cdfb65d27240ad60c629d5f1e6e560fbbda497ee1d7c80aeef2607ca533ae4a1",
+        "bytes": 13466
+      },
+      "media/lua/shared/Translate/EN/Mod.json": {
+        "sha256": "fc64b4e7be6c11b962b8d1e8011fd2e24f6529cc5fae2a7c993a7559b3161c93",
+        "bytes": 1483
+      },
+      "media/lua/shared/Translate/EN/Moveables.json": {
+        "sha256": "4c3ad5eb99ba5712cddad4db8a17564e8affd80c893f742fb1e85df1d7eaef40",
+        "bytes": 45
+      },
+      "media/lua/shared/Translate/EN/Recipes.json": {
+        "sha256": "bfd7dd5dc47dd20a9224e71faf122a7c0790c90c7169ea36e5d5357bd8f6c421",
+        "bytes": 85
+      },
+      "media/lua/shared/Translate/EN/Sandbox.json": {
+        "sha256": "9bd0b7bd91327e0ac052a74971818368bfc605d6935f5195ba96da686ba68fb2",
+        "bytes": 869
+      },
+      "media/lua/shared/Translate/EN/Tooltip.json": {
+        "sha256": "a46adb1470cfba148cbac969071230ba5d812f222ddfc8fd7b7a75e5ae6ff2b4",
+        "bytes": 407
+      },
+      "media/lua/server/SuQingPortals/ISAPower.lua": {
+        "sha256": "e5641f5511e1727e2464107f39e0150d030bb603fa42d0c8e64d9bc66282166d",
+        "bytes": 10335
+      },
+      "media/lua/server/SuQingPortals/LiveWirePower.lua": {
+        "sha256": "9ed96fc14b42bcbf9f13841c39d1b35e13b22320e37a610e458f463063141ae2",
+        "bytes": 9511
+      },
+      "media/lua/server/SuQingPortals/Power.lua": {
+        "sha256": "3cb0a325ce1e77a1e2ccc298dff4e1f13fd05633fc816f3d115dfd5ca3260a7f",
+        "bytes": 11276
+      },
+      "media/lua/server/SuQingPortals/World.lua": {
+        "sha256": "559685b1195cb5ddf8c599cc2cbc0a2fd38bf9dc8d9ef7499d95ab1d1ad506c6",
+        "bytes": 39749
+      },
+      "media/lua/client/SuQingPortals/Actions.lua": {
+        "sha256": "5ab8f3d63e29d82f0b0316fbf66d358c8f881487fe40c844a0d5f44cd651ceed",
+        "bytes": 4460
+      },
+      "media/lua/client/SuQingPortals/Build.lua": {
+        "sha256": "1f1249d56c8d311c0aa9fae15a951e4c2524867cea4f79a82a19d7d888432b5c",
+        "bytes": 390
+      },
+      "media/lua/client/SuQingPortals/Client.lua": {
+        "sha256": "8c0edf74cefba3a4aa99c9bce5be96ce26c82cd6838f83187d0360a149267a5b",
+        "bytes": 8842
+      },
+      "media/lua/client/SuQingPortals/InventoryGuard.lua": {
+        "sha256": "87117d51bffc4a8a0e264730a4beef79c89869084f308d715c2b6171934237a1",
+        "bytes": 8752
+      },
+      "media/lua/client/SuQingPortals/PowerDisplay.lua": {
+        "sha256": "d4f6b09f48123653ac5622e6847e419a0d132014634c1a3580ccc44a9b809b33",
+        "bytes": 3012
+      },
+      "media/lua/client/SuQingPortals/Transfer.lua": {
+        "sha256": "a6a104ac263ce31a9bd57c5bafd1dac5a4648cf1816ed50dfa6482975398be69",
+        "bytes": 21005
+      },
+      "media/lua/client/SuQingPortals/UI.lua": {
+        "sha256": "95e28d4a75bcda90e28826e33cfb6577b498b63beb9731dfcfa496a94ca33381",
+        "bytes": 21832
+      },
+      "media/lua/client/SuQingPortals/Viewpoint.lua": {
+        "sha256": "92911c1458466815ceff7713ccefe80f74fd61c90cff8840f294c005fb1eaa0d",
+        "bytes": 3290
+      },
+      "media/lua/client/SuQingPortals/VisualData.lua": {
+        "sha256": "a614666fb91c0d0365e448e501e81dd796929856140bfc329038b1f6b4fce0b0",
+        "bytes": 552232
+      }
+    }
+  },
+  "SuQingPortalsTravelGuard": {
+    "folder": "mods/SuQingPortalsTravelGuard/42.23",
+    "files": {
+      "mod.info": {
+        "sha256": "1eed37ae6229c92293b92640743cda60d6153a6b96fcadcce196186afa1af36e",
+        "bytes": 568
+      },
+      "README.md": {
+        "sha256": "d9e73940766d3bf3755cdde16f586ee6aabccbf27f1a6f0902698fba0c9435c8",
+        "bytes": 1616
+      },
+      "media/java/client/SuQingPortalsTravelGuard.jar": {
+        "sha256": "89f4816df962d396f8f0c653b7d57fae760e1618fd5afaa4223e32ccf9e758a5",
+        "bytes": 14423
+      }
+    }
+  }
+}
