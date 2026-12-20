@@ -1,6 +1,4 @@
-0.1.6-rc.19 · 2026-11-30
-支持 LiveWire 2.3.2 的供电与停电结算，修复中断旅程留下的传送锁。
-已完成离线核验，游戏内验收按各功能记录。
-
-Adds LiveWire 2.3.2 power checks and outage settlement, and recovers locks left by interrupted trips.
-Checked offline. See the module guides for gameplay verification.
+0.1.6-rc.21+guard.5 · B42.23.0
+行程保护 0.1.0-rc.5 适配 PZO b14d4982 与 ZombieBuddy 2.3.4。重新批准行程保护 JAR 后重启。传送门本体和旧分支保留。
+Travel Guard 0.1.0-rc.5 targets PZO b14d4982 and ZombieBuddy 2.3.4. Reapprove the Travel Guard JAR and restart. The base portal and older branches are unchanged.
+离线检查通过，实机待验。 / Offline checks passed. In-game testing pending.

@@ -1,18 +1,39 @@
 {
   "app_id": 108600,
   "workshop_id": "3834693880",
-  "version": "0.1.6-rc.21+b42.23.0",
-  "workshop_manifest": "1602807782971566337",
-  "content_tree_sha256": "b1c7b21b0d72245f06dca1831ec1342cae9b40c69a2760c6c9563705ee85a841",
+  "version": "0.1.6-rc.21+guard.5",
+  "workshop_manifest": "2609766211964389838",
+  "content_tree_sha256": "f2335e9d575fc90fed249c75ff3d01dbb7bbfa712669546f098ed70555383232",
   "mod_versions": {
     "SuQingPortals": "0.1.6-rc.21",
-    "SuQingPortalsTravelGuard": "0.1.0-rc.1",
+    "SuQingPortalsTravelGuard": "0.1.0-rc.5",
     "SuQingViewpointModelResources": "1.0.0"
   },
-  "content_bytes": 31122522,
+  "content_bytes": 31121992,
   "content_file_count": 307,
-  "verified_at_bjt": "2026-12-15 00:30:35",
-  "published_at_bjt": "2026-12-15 00:29:29",
+  "verified_at_bjt": "2026-12-20T12:33:35+08:00",
+  "published_at_bjt": "2026-12-20T12:21:32+08:00",
   "anonymous_download_matches": true,
-  "in_game_tested": false
+  "in_game_tested": false,
+  "previous_workshop_manifest": "1602807782971566337",
+  "changed_mod_ids": [
+    "SuQingPortalsTravelGuard"
+  ],
+  "changed_files": [
+    "mods/SuQingPortalsTravelGuard/42.23/media/java/client/SuQingPortalsTravelGuard.jar",
+    "mods/SuQingPortalsTravelGuard/42.23/mod.info",
+    "mods/SuQingPortalsTravelGuard/42.23/README.md"
+  ],
+  "added_mod_ids": [],
+  "workshop_description_sha256": "0fae075ebc0544cd54225b93a9a6d8b928c0a675f972c6c73c9c66b2e010e279",
+  "offline_tests": {
+    "lua_compilation": true,
+    "json_parsing": true
+  },
+  "java": {
+    "SuQingPortalsTravelGuard": {
+      "jar_sha256": "cd5ee8f0d652cc791e454ae00f13cfd93d2f30e1f4d23daea0ca28df4f723d84",
+      "reproduced_classes": 12
+    }
+  }
 }

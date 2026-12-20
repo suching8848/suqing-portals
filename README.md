@@ -2,6 +2,18 @@
 
 [简体中文](README.md) · [English](README.en.md)
 
+## B42.23.0 · 2026-12-20
+
+[0.1.6-rc.21+guard.5](https://steamcommunity.com/sharedfiles/filedetails/?id=3834693880) · [发布核验](publishing/42.23.0-3834693880.json)
+
+行程保护 0.1.0-rc.5 适配 PZO b14d4982 与 ZombieBuddy 2.3.4。重新批准行程保护 JAR 后重启。传送门本体和旧分支保留。
+
+可选 Viewpoint 模型资源仍保留在旧版分支。
+
+Steam 匿名下载已逐文件核对。离线检查通过，实机待验。完整游戏文件从工坊获取。[分支清单](publishing/branches-42.23.0.json)
+
+## 历史版本及使用说明
+
 ## B42.23.0 · 2026-12-15
 
 [3834693880 · 0.1.6-rc.21+b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3834693880) · [SHA-256](publishing/42.23.0-3834693880.json)

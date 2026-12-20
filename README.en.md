@@ -2,6 +2,18 @@
 
 [简体中文](README.md) · [English](README.en.md)
 
+## B42.23.0 · 2026-12-20
+
+[0.1.6-rc.21+guard.5](https://steamcommunity.com/sharedfiles/filedetails/?id=3834693880) · [Release verification](publishing/42.23.0-3834693880.json)
+
+Travel Guard 0.1.0-rc.5 targets PZO b14d4982 and ZombieBuddy 2.3.4. Reapprove the Travel Guard JAR and restart. The base portal and older branches are unchanged.
+
+The optional Viewpoint resource pack remains on the older branch.
+
+Verified the anonymous Steam download file by file. Offline checks passed. In-game testing is pending. Get the complete runtime from the Workshop. [Branch manifest](publishing/branches-42.23.0.json)
+
+## Earlier releases and usage notes
+
 ## B42.23.0 · 2026-12-15
 
 [3834693880 · 0.1.6-rc.21+b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3834693880) · [SHA-256](publishing/42.23.0-3834693880.json)

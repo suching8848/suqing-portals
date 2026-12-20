@@ -21,12 +21,12 @@ final class Compatibility {
         "zombie/iso/IsoMovingObject.class", "5C48B89651BB18AF44C0FFB227776240A88F4652AC6DAFDBD6C4D092C959BF9A"
     );
     private static final Map<String, String> PZO_FILES = Map.of(
-        "agent/pzopt-agent.jar", "3E7ACEF81DB01085CF779B6AFF2E6884E53FE2BD8CC670A3E8F3D3EE1B07D14B",
-        "overrides/zombie/characters/IsoPlayer.class", "9ED8AB0A45D3A7C43B8612DFDCE939D579272F55EF775749BA1F819BC46F02EB",
-        "overrides/zombie/characters/IsoGameCharacter.class", "1DA9D4321CA48B6840B75396740F84AD37130233A56A772551F2D3202F4958A8",
-        "overrides/zombie/iso/IsoMovingObject.class", "9D22FF7C693F3B2B9F7567122137609FC8D46D8514CE51E32019F520A00B781B",
-        "overrides/zombie/characters/IsoZombie.class", "E26A1EB8C9F3EF088CB62A7EBD2CA04260EB63CA1C32B4AB50B4029929DD4729",
-        "overrides/zombie/iso/IsoChunkMap.class", "A8B953457491CB2A9186B8165A89975F0B19020D47724E7C5F33EEDFBC8A4BA3"
+        "agent/pzopt-agent.jar", "284102E8622395ACF3591F282E7DBFE698F0DFED39179D8E3916B330E6E819F4",
+        "overrides/zombie/characters/IsoPlayer.class", "5B33441250C1B565B12E8096C1E404D7263CA103CC71F9AAC5D6A535AADC564E",
+        "overrides/zombie/characters/IsoGameCharacter.class", "9E0E7371D8F8CC843FB3E7C12BAFAC0C0B1AD436E5CDDB99AEDF84A898869BA8",
+        "overrides/zombie/iso/IsoMovingObject.class", "FF099B0DE4D52F47C60621023667A4AF62D7B1B95627696739F2A331A962FD67",
+        "overrides/zombie/characters/IsoZombie.class", "F14721997694ED3039F0A82009C4AF0EDCC76F8DEAA339510F050EF7F90D5E0E",
+        "overrides/zombie/iso/IsoChunkMap.class", "0E8DC67FA5AA358CC6AE59134AC0D951D05DF60B1B5D2AA294A70E885424C38C"
     );
     private static final String ZOMBIE_BUDDY_HASH = "EB79B9876332010733A8E0D7CE4FE0377846059A9E28859029E2A0FB449F6CF2";
 
@@ -59,7 +59,8 @@ final class Compatibility {
             try (InputStream in = Files.newInputStream(pzo.resolve("build-info.properties"))) {
                 pzoBuild.load(in);
             }
-            if (!Core.getGitRevisionString().equals(pzoBuild.getProperty("revision"))) {
+            if (!"b14d4982".equals(pzoBuild.getProperty("commit"))
+                    || !Core.getGitRevisionString().equals(pzoBuild.getProperty("revision"))) {
                 throw new IOException("PZO and the game use different revisions");
             }
             for (var entry : PZO_FILES.entrySet()) {

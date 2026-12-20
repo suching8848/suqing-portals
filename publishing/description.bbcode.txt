@@ -1,10 +1,11 @@
+Viewpoint 仅旧版 / Older builds only.
 [h1]蘇清的传送门[/h1]
 建造并配对传送门，用可反复充电的汽车电池连接据点。出发门提供旅程电量，到达门即使没有电池或当地停电，也能接收人物。
 
-[b]0.1.6-rc.19 · B42.22.2 · 单人游戏[/b]
+[b]0.1.6-rc.21 · B42.23.0 · 单人游戏[/b]
 
 [h2]安装与启用[/h2]
-订阅本条目会同时下载传送门本体和行程保护（SuQingPortalsTravelGuard）。启用传送门须加载行程保护与 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853]ZombieBuddy[/url]。行程保护适用于已核验的 B42.22.2、PZ Optimization 和 ZombieBuddy 2.3.4 单人组合，请按加载器要求批准 JAR。
+订阅本条目会同时下载传送门本体和行程保护（SuQingPortalsTravelGuard）。启用传送门须加载行程保护与 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853]ZombieBuddy[/url]。行程保护 rc.5 适用于已核验的 B42.23.0、PZO b14d4982 和 ZombieBuddy 2.3.4 单人组合，请按加载器要求批准 JAR。
 可选三维资源需要 Viewpoint 0.1.7。启用后从 Delete → Graphics → Resource Packs 选择传送门或返鲜冰箱模型。
 
 [h2]功能与使用[/h2]
@@ -28,7 +29,7 @@
 
 [b]可选Immersive Solar Arrays 1.2.15 / 1.2.16[/b]（工坊3781944805，Mod ID ISA）：从选定银行真实储能扣费，不把太阳能代理发电机当燃油机。未知版本、ISA-Fix或接口不能核实时拒绝桥接，不能凭通电标记免费充电。另一个[BETA]-Fix工坊包不受支持。未装ISA仍可用普通发电机。
 
-[b]可选 Live Wire 1.7.2 / 2.0.0–2.0.3 / 2.1.0–2.1.6 / 2.1.8 / 2.2.0–2.2.1 / 2.3.0–2.3.2[/b]（工坊 3821807453，Mod ID batman_LiveWire）。市电、独立发电机和受支持的 ISA 优先。门在实际供电范围内且设备回路开启时，按成功充入量从已加载电池柜扣除储能。每满电等量消耗 0.30 kWh（逆变器输出侧），柜侧扣量计入逆变效率。
+[b]可选 Live Wire 1.7.2 / 2.0.0–2.0.3 / 2.1.0–2.1.6 / 2.1.8 / 2.2.0–2.2.1 / 2.3.0–2.3.2 / 2.3.4–2.3.5[/b]（工坊 3821807453，Mod ID batman_LiveWire）。市电、独立发电机和受支持的 ISA 优先。门在实际供电范围内且设备回路开启时，按成功充入量从已加载电池柜扣除储能。每满电等量消耗 0.30 kWh（逆变器输出侧），柜侧扣量计入逆变效率。
 
 [h2]范围与注意[/h2]
 本体以 Lua 实现。支持同一世界的人物与随身物品，[b]不支持车辆、拖挂或联机[/b]。配方、原电池及schema3保持，已有门不补扣新材料。
@@ -38,10 +39,10 @@
 [h1]SuQing's Portals[/h1]
 Build paired portals and connect your bases with rechargeable car batteries. Departure pays; arrival needs no batteries or local electricity.
 
-[b]0.1.6-rc.19 · B42.22.2 · Single-player[/b]
+[b]0.1.6-rc.21 · B42.23.0 · Single-player[/b]
 
 [h2]Installation and activation[/h2]
-This Workshop item downloads both Portals and Travel Guard (SuQingPortalsTravelGuard). Enabling Portals requires Travel Guard and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853]ZombieBuddy[/url]. Travel Guard targets the verified single-player setup with B42.22.2, PZ Optimization and ZombieBuddy 2.3.4. Approve the JAR as required by the loader.
+This Workshop item downloads both Portals and Travel Guard (SuQingPortalsTravelGuard). Enabling Portals requires Travel Guard and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853]ZombieBuddy[/url]. Travel Guard targets the verified single-player setup with B42.23.0, PZO b14d4982 and ZombieBuddy 2.3.4. Approve the JAR as required by the loader.
 Optional model resources require Viewpoint 0.1.7. Select the portal or fridge models under Delete → Graphics → Resource Packs.
 
 [h2]Features and use[/h2]
@@ -65,7 +66,7 @@ Charging requires a loaded gate, verified local supply and a healthy unfilled ba
 
 [b]Optional Immersive Solar Arrays 1.2.15 / 1.2.16[/b] (Workshop 3781944805, Mod ID ISA) pays from one selected bank's real storage. Its proxy is not a fuel generator. Unknown versions, ISA-Fix and unverifiable interfaces are rejected, not free charging. The separate [BETA]-Fix package is unsupported. Ordinary generators work without ISA.
 
-[b]Optional Live Wire 1.7.2 / 2.0.0–2.0.3 / 2.1.0–2.1.6 / 2.1.8 / 2.2.0–2.2.1 / 2.3.0–2.3.2[/b] (Workshop 3821807453, mod ID batman_LiveWire). Indoor mains, independent generators and supported ISA sources take priority. With the equipment circuit enabled, a gate inside the powered area draws from a loaded battery cabinet and pays only for charge actually stored. Each full-battery equivalent costs 0.30 kWh at the inverter output.
+[b]Optional Live Wire 1.7.2 / 2.0.0–2.0.3 / 2.1.0–2.1.6 / 2.1.8 / 2.2.0–2.2.1 / 2.3.0–2.3.2 / 2.3.4–2.3.5[/b] (Workshop 3821807453, mod ID batman_LiveWire). Indoor mains, independent generators and supported ISA sources take priority. With the equipment circuit enabled, a gate inside the powered area draws from a loaded battery cabinet and pays only for charge actually stored. Each full-battery equivalent costs 0.30 kWh at the inverter output.
 
 The generator panel displays portal demand and the combined total. Load-only estimates may omit the separate debit.
 
@@ -76,3 +77,4 @@ Retrieve batteries and unpair before disabling. Use the context recovery action 
 
 支持 LiveWire 2.3.2 的供电与停电结算，修复中断旅程留下的传送锁。
 Adds LiveWire 2.3.2 power checks and outage settlement, and recovers locks left by interrupted trips.
+
