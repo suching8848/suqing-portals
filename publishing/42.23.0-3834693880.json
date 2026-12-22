@@ -1,39 +1,42 @@
 {
   "app_id": 108600,
   "workshop_id": "3834693880",
-  "version": "0.1.6-rc.21+guard.5",
-  "workshop_manifest": "2609766211964389838",
-  "content_tree_sha256": "f2335e9d575fc90fed249c75ff3d01dbb7bbfa712669546f098ed70555383232",
+  "version": "0.1.6-rc.21+guard.5.c6429016",
+  "workshop_manifest": "704202528532774556",
+  "content_tree_sha256": "d3068ca3937d958de34b363dd92879126c73264ad669497aaeaa3e39aea0858c",
   "mod_versions": {
     "SuQingPortals": "0.1.6-rc.21",
     "SuQingPortalsTravelGuard": "0.1.0-rc.5",
     "SuQingViewpointModelResources": "1.0.0"
   },
-  "content_bytes": 31121992,
+  "content_bytes": 31122013,
   "content_file_count": 307,
-  "verified_at_bjt": "2026-12-20T12:33:35+08:00",
-  "published_at_bjt": "2026-12-20T12:21:32+08:00",
+  "verified_at_bjt": "2026-12-23 01:14:11",
+  "published_at_bjt": "2026-12-23T01:11:56+08:00",
   "anonymous_download_matches": true,
   "in_game_tested": false,
-  "previous_workshop_manifest": "1602807782971566337",
+  "previous_workshop_manifest": "2609766211964389838",
   "changed_mod_ids": [
     "SuQingPortalsTravelGuard"
   ],
   "changed_files": [
     "mods/SuQingPortalsTravelGuard/42.23/media/java/client/SuQingPortalsTravelGuard.jar",
-    "mods/SuQingPortalsTravelGuard/42.23/mod.info",
-    "mods/SuQingPortalsTravelGuard/42.23/README.md"
+    "mods/SuQingPortalsTravelGuard/42.23/mod.info"
   ],
   "added_mod_ids": [],
-  "workshop_description_sha256": "0fae075ebc0544cd54225b93a9a6d8b928c0a675f972c6c73c9c66b2e010e279",
+  "workshop_description_sha256": "c9c835d2f36888ff68307171d1bafcec16ecee82741b2d45166c5d63696f75a4",
   "offline_tests": {
     "lua_compilation": true,
     "json_parsing": true
   },
   "java": {
     "SuQingPortalsTravelGuard": {
-      "jar_sha256": "cd5ee8f0d652cc791e454ae00f13cfd93d2f30e1f4d23daea0ca28df4f723d84",
-      "reproduced_classes": 12
+      "jar_sha256": "ed0c182d87b40616fe54cb348233757cfbb2afea60902963b2164aaaa84773da",
+      "reproduced_classes": 12,
+      "updated_classes": [
+        "suqingportaltravelguard/Compatibility.class"
+      ],
+      "build_note": "Compatibility.java compiled with javac --release 25. Legacy classes retained. Offline byte comparisons used both the default and -g debug settings."
     }
   }
 }

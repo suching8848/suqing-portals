@@ -1,4 +1,4 @@
-0.1.6-rc.21+guard.5 · B42.23.0
-行程保护 0.1.0-rc.5 适配 PZO b14d4982 与 ZombieBuddy 2.3.4。重新批准行程保护 JAR 后重启。传送门本体和旧分支保留。
-Travel Guard 0.1.0-rc.5 targets PZO b14d4982 and ZombieBuddy 2.3.4. Reapprove the Travel Guard JAR and restart. The base portal and older branches are unchanged.
-离线检查通过，实机待验。 / Offline checks passed. In-game testing pending.
+0.1.6-rc.21+guard.5.c6429016 · B42.23.0
+更新行程保护的兼容性检查。单人需要 PZO c6429016-dirty 和 ZombieBuddy 2.3.4。请重新批准行程保护 JAR。传送门本体、电量和配对规则不变。
+Travel Guard now checks for PZO c6429016-dirty and ZombieBuddy 2.3.4 in single-player. Review and approve the updated Travel Guard JAR. Portal pairing and power use are unchanged.
+离线验证通过，游戏内待验。 / Offline checks passed. In-game testing pending.

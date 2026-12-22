@@ -2,6 +2,16 @@
 
 [简体中文](README.md) · [English](README.en.md)
 
+## B42.23.0 · 2026-12-23
+
+[0.1.6-rc.21+guard.5.c6429016](https://steamcommunity.com/sharedfiles/filedetails/?id=3834693880) · [Release checks](publishing/42.23.0-3834693880.json)
+
+Travel Guard now checks for PZO c6429016-dirty and ZombieBuddy 2.3.4 in single-player. Review and approve the updated Travel Guard JAR. Portal pairing and power use are unchanged.
+
+Offline checks passed. Every file matched the anonymous Steam download. In-game testing is pending.
+
+## Earlier releases and usage notes
+
 ## B42.23.0 · 2026-12-20
 
 [0.1.6-rc.21+guard.5](https://steamcommunity.com/sharedfiles/filedetails/?id=3834693880) · [Release verification](publishing/42.23.0-3834693880.json)

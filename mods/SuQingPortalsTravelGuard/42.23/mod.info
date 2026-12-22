@@ -10,5 +10,5 @@ javaPkgName=suqingportaltravelguard
 versionMin=42.23.0
 versionMax=42.23.0
 
-description=Single-player B42.23.0. Requires ZombieBuddy 2.3.4 and the compatible PZO build b14d4982. Other profiles are not supported.
-descriptionzh=单人 B42.23.0，需 ZombieBuddy 2.3.4 与 PZO b14d4982 配套。其他组合暂不支持。
+description=Single-player B42.23.0. Requires ZombieBuddy 2.3.4 and the compatible PZO build c6429016-dirty. Other profiles are not supported.
+descriptionzh=单人 B42.23.0，需 ZombieBuddy 2.3.4 与 PZO c6429016-dirty 配套。其他组合暂不支持。

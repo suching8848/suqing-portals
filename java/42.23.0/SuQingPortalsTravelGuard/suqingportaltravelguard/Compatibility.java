@@ -21,8 +21,8 @@ final class Compatibility {
         "zombie/iso/IsoMovingObject.class", "5C48B89651BB18AF44C0FFB227776240A88F4652AC6DAFDBD6C4D092C959BF9A"
     );
     private static final Map<String, String> PZO_FILES = Map.of(
-        "agent/pzopt-agent.jar", "284102E8622395ACF3591F282E7DBFE698F0DFED39179D8E3916B330E6E819F4",
-        "overrides/zombie/characters/IsoPlayer.class", "5B33441250C1B565B12E8096C1E404D7263CA103CC71F9AAC5D6A535AADC564E",
+        "agent/pzopt-agent.jar", "415435FCC1AC2ADDC7E9F8F87F8333C91D86985A9FDA41A16CF97B7B45C98A15",
+        "overrides/zombie/characters/IsoPlayer.class", "EC16F7004B4FE487E3B455EE671B8550433ECC048F41E3191C40275E8D30EA58",
         "overrides/zombie/characters/IsoGameCharacter.class", "9E0E7371D8F8CC843FB3E7C12BAFAC0C0B1AD436E5CDDB99AEDF84A898869BA8",
         "overrides/zombie/iso/IsoMovingObject.class", "FF099B0DE4D52F47C60621023667A4AF62D7B1B95627696739F2A331A962FD67",
         "overrides/zombie/characters/IsoZombie.class", "F14721997694ED3039F0A82009C4AF0EDCC76F8DEAA339510F050EF7F90D5E0E",
@@ -59,7 +59,7 @@ final class Compatibility {
             try (InputStream in = Files.newInputStream(pzo.resolve("build-info.properties"))) {
                 pzoBuild.load(in);
             }
-            if (!"b14d4982".equals(pzoBuild.getProperty("commit"))
+            if (!"c6429016-dirty".equals(pzoBuild.getProperty("commit"))
                     || !Core.getGitRevisionString().equals(pzoBuild.getProperty("revision"))) {
                 throw new IOException("PZO and the game use different revisions");
             }

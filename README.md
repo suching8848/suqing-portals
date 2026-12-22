@@ -2,6 +2,16 @@
 
 [简体中文](README.md) · [English](README.en.md)
 
+## B42.23.0 · 2026-12-23
+
+[0.1.6-rc.21+guard.5.c6429016](https://steamcommunity.com/sharedfiles/filedetails/?id=3834693880) · [发布核验](publishing/42.23.0-3834693880.json)
+
+更新行程保护的兼容性检查。单人需要 PZO c6429016-dirty 和 ZombieBuddy 2.3.4。请重新批准行程保护 JAR。传送门本体、电量和配对规则不变。
+
+已核对离线测试及 Steam 匿名下载文件。实际游戏表现待验证。
+
+## 以往发布与使用说明
+
 ## B42.23.0 · 2026-12-20
 
 [0.1.6-rc.21+guard.5](https://steamcommunity.com/sharedfiles/filedetails/?id=3834693880) · [发布核验](publishing/42.23.0-3834693880.json)
