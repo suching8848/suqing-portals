@@ -5,7 +5,7 @@ Viewpoint 仅旧版 / Older builds only.
 [b]0.1.6-rc.21 · B42.23.0 · 单人游戏[/b]
 
 [h2]安装与启用[/h2]
-同时下载传送门与行程保护（SuQingPortalsTravelGuard）。单人需启用行程保护、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853]ZombieBuddy 2.3.4[/url] 和 PZO c6429016-dirty。请重新批准行程保护 JAR。
+同时下载传送门与行程保护（SuQingPortalsTravelGuard）。单人需启用行程保护、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853]ZombieBuddy 2.3.4[/url] 和 PZO 427c0395-dirty。请重新批准行程保护 JAR。
 可选三维资源需要 Viewpoint 0.1.7。启用后从 Delete → Graphics → Resource Packs 选择传送门或返鲜冰箱模型。
 
 [h2]功能与使用[/h2]
@@ -42,7 +42,7 @@ Build paired portals and connect your bases with rechargeable car batteries. Dep
 [b]0.1.6-rc.21 · B42.23.0 · Single-player[/b]
 
 [h2]Installation and activation[/h2]
-Includes Portals and Travel Guard (SuQingPortalsTravelGuard). Single-player requires Travel Guard, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853]ZombieBuddy 2.3.4[/url] and PZO c6429016-dirty. Reapprove the Travel Guard JAR.
+Includes Portals and Travel Guard (SuQingPortalsTravelGuard). Single-player requires Travel Guard, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853]ZombieBuddy 2.3.4[/url] and PZO 427c0395-dirty. Reapprove the Travel Guard JAR.
 Optional model resources require Viewpoint 0.1.7. Select the portal or fridge models under Delete → Graphics → Resource Packs.
 
 [h2]Features and use[/h2]

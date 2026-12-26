@@ -1,21 +1,21 @@
 {
   "app_id": 108600,
   "workshop_id": "3834693880",
-  "version": "0.1.6-rc.21+guard.5.c6429016",
-  "workshop_manifest": "704202528532774556",
-  "content_tree_sha256": "d3068ca3937d958de34b363dd92879126c73264ad669497aaeaa3e39aea0858c",
+  "version": "0.1.6-rc.21+guard.5.427c0395",
+  "workshop_manifest": "4396333864605398810",
+  "content_tree_sha256": "6a033831bb97131d95468be2f2299b84d6ddf332a6beb8aec875127fa68da8bc",
   "mod_versions": {
     "SuQingPortals": "0.1.6-rc.21",
     "SuQingPortalsTravelGuard": "0.1.0-rc.5",
     "SuQingViewpointModelResources": "1.0.0"
   },
-  "content_bytes": 31122013,
+  "content_bytes": 31122004,
   "content_file_count": 307,
-  "verified_at_bjt": "2026-12-23 01:14:11",
-  "published_at_bjt": "2026-12-23T01:11:56+08:00",
+  "verified_at_bjt": "2026-12-26 12:38:09",
+  "published_at_bjt": "2026-12-26T12:37:42+08:00",
   "anonymous_download_matches": true,
   "in_game_tested": false,
-  "previous_workshop_manifest": "2609766211964389838",
+  "previous_workshop_manifest": "704202528532774556",
   "changed_mod_ids": [
     "SuQingPortalsTravelGuard"
   ],
@@ -24,19 +24,28 @@
     "mods/SuQingPortalsTravelGuard/42.23/mod.info"
   ],
   "added_mod_ids": [],
-  "workshop_description_sha256": "c9c835d2f36888ff68307171d1bafcec16ecee82741b2d45166c5d63696f75a4",
+  "workshop_description_sha256": "f44dfdec69a5e26c99417fd6f8c43e1ac88881df59eb73f38e4f7b718c65984f",
   "offline_tests": {
     "lua_compilation": true,
-    "json_parsing": true
+    "json_parsing": true,
+    "lua": 30,
+    "json": 24,
+    "jar": 2,
+    "files": 307
   },
   "java": {
     "SuQingPortalsTravelGuard": {
-      "jar_sha256": "ed0c182d87b40616fe54cb348233757cfbb2afea60902963b2164aaaa84773da",
+      "jar_sha256": "9a59c1c7d47cda0463994a2878d92883f6805c4c2e7a3664a21f96da5c793884",
       "reproduced_classes": 12,
       "updated_classes": [
         "suqingportaltravelguard/Compatibility.class"
       ],
       "build_note": "Compatibility.java compiled with javac --release 25. Legacy classes retained. Offline byte comparisons used both the default and -g debug settings."
     }
+  },
+  "sandbox_changes": {
+    "added": 0,
+    "removed": 0,
+    "default_changed": 0
   }
 }

@@ -556,11 +556,11 @@
     "folder": "mods/SuQingPortalsTravelGuard/42.23",
     "files": {
       "media/java/client/SuQingPortalsTravelGuard.jar": {
-        "sha256": "ed0c182d87b40616fe54cb348233757cfbb2afea60902963b2164aaaa84773da",
-        "bytes": 13926
+        "sha256": "9a59c1c7d47cda0463994a2878d92883f6805c4c2e7a3664a21f96da5c793884",
+        "bytes": 13917
       },
       "mod.info": {
-        "sha256": "b134115d78775f9caed8655c4290e3e7f1005e8c5fd44e04c8e397330c1245e9",
+        "sha256": "6ee153c92b0a14760a10398940049b3ba6f0e0a82688da56b0834193010d8ab1",
         "bytes": 566
       },
       "README.md": {
